@@ -30,7 +30,7 @@ package.json の dependencies に以下を追加
 
 ```json
 "@sutech_jp/raas-react-client": "0.1.59",
-"@sutech_jp/datatraveler-react-client": "0.1.36"
+"@sutech_jp/datatraveler-react-client": "0.1.39"
 ```
 
 npm もしくは yarn で install を実行

@@ -20,6 +20,11 @@ export const createMappingSession = async (): Promise<Session> => {
   return await createDataTravelerSession(`/mapping`)
 }
 
+// 取込データの編集画面（DataTravelerWebFormEdit）用のセッション
+export const createWebFormEditSession = async (): Promise<Session> => {
+  return await createDataTravelerSession(`/webform/edit`)
+}
+
 export const createGallerySession = async (application: string, schema: string): Promise<Session> => {
   return await createReportSession(`/gallery/${application}/${schema}`)
 }

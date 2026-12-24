@@ -1,4 +1,4 @@
-import { useParams } from 'react-router-dom'
+import { Link, useParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { getResult, Result } from '../../api'
 import Loading from '../../components/Loading'
@@ -39,6 +39,8 @@ const Page = () => {
               <a href={d.pdfUrl} type="application/pdf" target="_blank" rel="noreferrer">
                 {d.dataId}
               </a>
+              {/* 取り込んだ請求データを 1 件ずつ編集する（pages/result/edit/[dataId].tsx） */}
+              <Link to={`edit/${d.dataId}`}>編集</Link>
             </li>
           ))}
         </ul>
