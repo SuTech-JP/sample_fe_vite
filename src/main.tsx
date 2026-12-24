@@ -14,6 +14,7 @@ import OrganizerPage from './pages/organizer/index.tsx'
 import DictionaryPage from './pages/dictionary/index.tsx'
 import LogoPage from './pages/logo/index.tsx'
 import ResultPage from './pages/result/[id].tsx'
+import ResultEditPage from './pages/result/edit/[dataId].tsx'
 import './index.css'
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
@@ -38,6 +39,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
         </Route>
         <Route path="result">
           <Route path=":id" element={<ResultPage />} />
+          <Route path=":id/edit/:dataId" element={<ResultEditPage />} />
         </Route>
         <Route path="organizer" element={<OrganizerPage />} />
         <Route path="dictionary" element={<DictionaryPage />} />

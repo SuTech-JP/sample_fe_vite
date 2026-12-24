@@ -183,6 +183,11 @@ iframe {
   font-size: 0.875rem;
 }
 
+.result-pdf-list li {
+  display: flex;
+  gap: 16px;
+}
+
 .result-pdf-list a {
   color: var(--color-primary);
 }
